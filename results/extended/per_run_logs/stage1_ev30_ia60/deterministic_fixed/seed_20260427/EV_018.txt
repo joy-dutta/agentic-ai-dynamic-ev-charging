@@ -1,0 +1,64 @@
+Flow Log for EV_018
+========================================================================
+Controller: deterministic_fixed
+Intent file: ev_intent_18
+Arrival minute: 17.00
+Vehicle: BYD Seal 82.5 kWh RWD Design
+EV strategy: greedy
+Decision source: deterministic_fixed
+Situation: EV_018 is a BYD Seal 82.5 kWh RWD Design at location (14.01, 1.61) km. SoC is 15%, target SoC is 78%. The driver is pragmatic and chooses the best immediate weighted tradeoff across time, price, distance, and MCV suitability.
+
+Operator Context
+------------------------------------------------------------------------
+Operator mode=revenue; target wait <= 10 min, ideal 5 min.
+Observed EV arrival: EV_018 at t=17.0 min, strategy=greedy, energy_need=52.0 kWh.
+Projected FCS wait for EV_018 at FCS_1: 1.4 min before new MCV action.
+Projected FCS wait for EV_018 at FCS_2: 30.2 min before new MCV action.
+Projected FCS wait for EV_018 at FCS_3: 0.0 min before new MCV action.
+No extra MCV deployed to FCS_2: already has sufficient assigned MCV support.
+No new MCV deployment this minute; current capacity and policy threshold are used.
+
+Ranked Charging Options
+------------------------------------------------------------------------
+Rank 1: FCS_2
+  type=fcs, fcs_location=FCS_2, price=$0.42/kWh
+  travel=8.8 min, wait=30.2 min, service=31.2 min, total=70.2 min
+  cost=$21.84, estimated_satisfaction=66.5/100
+  score=0.2109, breakdown={'norm_time': 1.0, 'norm_cost': 0.0, 'norm_distance': 0.0, 'w_time': 0.211, 'w_price': 0.602, 'w_distance': 0.187, 'mcv_adjustment': 0.0, 'final_score': 0.2109}
+Rank 2: FCS_1
+  type=fcs, fcs_location=FCS_1, price=$0.42/kWh
+  travel=24.8 min, wait=1.4 min, service=31.2 min, total=57.4 min
+  cost=$21.84, estimated_satisfaction=87.4/100
+  score=0.2333, breakdown={'norm_time': 0.561, 'norm_cost': 0.0, 'norm_distance': 0.616, 'w_time': 0.211, 'w_price': 0.602, 'w_distance': 0.187, 'mcv_adjustment': 0.0, 'final_score': 0.2333}
+Rank 3: FCS_3
+  type=fcs, fcs_location=FCS_3, price=$0.42/kWh
+  travel=34.8 min, wait=0.0 min, service=31.2 min, total=66.0 min
+  cost=$21.84, estimated_satisfaction=86.8/100
+  score=0.3673, breakdown={'norm_time': 0.857, 'norm_cost': 0.0, 'norm_distance': 1.0, 'w_time': 0.211, 'w_price': 0.602, 'w_distance': 0.187, 'mcv_adjustment': 0.0, 'final_score': 0.3673}
+Rank 4: MCV_3@FCS_2
+  type=mcv, fcs_location=FCS_2, price=$0.51/kWh
+  travel=8.8 min, wait=1.2 min, service=31.2 min, total=41.2 min
+  cost=$26.52, estimated_satisfaction=92.4/100
+  score=0.6324, breakdown={'norm_time': 0.0, 'norm_cost': 1.0, 'norm_distance': 0.0, 'w_time': 0.211, 'w_price': 0.602, 'w_distance': 0.187, 'mcv_adjustment': 0.03, 'final_score': 0.6324}
+Rank 5: MCV_4@FCS_2
+  type=mcv, fcs_location=FCS_2, price=$0.51/kWh
+  travel=8.8 min, wait=2.2 min, service=31.2 min, total=42.2 min
+  cost=$26.52, estimated_satisfaction=89.9/100
+  score=0.6397, breakdown={'norm_time': 0.035, 'norm_cost': 1.0, 'norm_distance': 0.0, 'w_time': 0.211, 'w_price': 0.602, 'w_distance': 0.187, 'mcv_adjustment': 0.03, 'final_score': 0.6397}
+Rank 6: MCV_1@FCS_1
+  type=mcv, fcs_location=FCS_1, price=$0.51/kWh
+  travel=24.8 min, wait=0.0 min, service=31.2 min, total=56.0 min
+  cost=$26.52, estimated_satisfaction=85.5/100
+  score=0.8552, breakdown={'norm_time': 0.511, 'norm_cost': 1.0, 'norm_distance': 0.616, 'w_time': 0.211, 'w_price': 0.602, 'w_distance': 0.187, 'mcv_adjustment': 0.03, 'final_score': 0.8552}
+Rank 7: MCV_2@FCS_1
+  type=mcv, fcs_location=FCS_1, price=$0.51/kWh
+  travel=24.8 min, wait=0.0 min, service=31.2 min, total=56.0 min
+  cost=$26.52, estimated_satisfaction=85.5/100
+  score=0.8552, breakdown={'norm_time': 0.511, 'norm_cost': 1.0, 'norm_distance': 0.616, 'w_time': 0.211, 'w_price': 0.602, 'w_distance': 0.187, 'mcv_adjustment': 0.03, 'final_score': 0.8552}
+
+Final EV Decision
+------------------------------------------------------------------------
+Chosen option: FCS_2
+Charging starts at t=56.0 min and ends at t=87.2 min.
+Satisfaction score: 66.5/100
+Decision regret: 0.0/100

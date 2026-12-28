@@ -1,0 +1,19 @@
+ev_id,brand,model,strategy,chosen_option,resource_type,fcs_location,wait_min,total_time_min,cost_usd,satisfaction,decision_regret,decision_source,llm_confidence,llm_reason,log_path
+EV_001,Tesla,Model Y Long Range AWD,time_optimized,FCS_3,fcs,FCS_3,7.1,42.15,15.75,89.8,0.0,deterministic_fixed,,,EV_001.txt
+EV_002,Tesla,Model 3 Long Range AWD,time_optimized,FCS_2,fcs,FCS_2,0.0,35.94,16.38,100.0,0.0,deterministic_fixed,,,EV_002.txt
+EV_003,Tesla,Model Y Long Range AWD,cost_optimized,FCS_1,fcs,FCS_1,11.56,41.24,13.23,89.7,0.0,deterministic_fixed,,,EV_003.txt
+EV_004,Tesla,Model 3 Long Range AWD,cost_optimized,FCS_2,fcs,FCS_2,6.98,28.84,13.86,92.6,0.0,deterministic_fixed,,,EV_004.txt
+EV_005,Tesla,Model S Long Range,greedy,FCS_2,fcs,FCS_2,0.98,40.32,25.54,100.0,0.0,deterministic_fixed,,,EV_005.txt
+EV_006,BYD,Seal 82.5 kWh RWD Design,greedy,FCS_1,fcs,FCS_1,23.46,58.26,17.68,72.9,0.0,deterministic_fixed,,,EV_006.txt
+EV_007,BYD,ATTO 3,greedy,FCS_2,fcs,FCS_2,9.2,48.65,14.24,88.0,0.0,deterministic_fixed,,,EV_007.txt
+EV_008,BYD,Seal 82.5 kWh RWD Design,greedy,FCS_2,fcs,FCS_2,19.04,46.14,14.91,79.3,0.0,deterministic_fixed,,,EV_008.txt
+EV_009,Geely,EX5,greedy,FCS_2,fcs,FCS_2,19.48,47.95,12.64,75.6,0.0,deterministic_fixed,,,EV_009.txt
+EV_010,Volkswagen,ID.4 Pro,greedy,FCS_2,fcs,FCS_2,26.88,53.02,14.87,69.9,0.0,deterministic_fixed,,,EV_010.txt
+EV_011,Tesla,Model Y Long Range AWD,time_optimized,MCV_3@FCS_2,mcv,FCS_2,9.7,35.48,19.48,84.9,0.0,deterministic_fixed,,,EV_011.txt
+EV_012,Tesla,Model 3 Long Range AWD,time_optimized,MCV_1@FCS_1,mcv,FCS_1,3.66,28.9,17.95,91.2,0.0,deterministic_fixed,,,EV_012.txt
+EV_013,Tesla,Model Y Long Range AWD,cost_optimized,FCS_3,fcs,FCS_3,5.08,35.42,15.12,94.0,0.0,deterministic_fixed,,,EV_013.txt
+EV_014,Tesla,Model 3 Long Range AWD,cost_optimized,FCS_3,fcs,FCS_3,0.0,40.02,14.49,95.0,0.0,deterministic_fixed,,,EV_014.txt
+EV_015,Tesla,Model S Long Range,greedy,FCS_2,fcs,FCS_2,32.92,63.1,25.16,68.9,0.0,deterministic_fixed,,,EV_015.txt
+EV_016,BYD,Seal 82.5 kWh RWD Design,greedy,FCS_2,fcs,FCS_2,32.67,56.99,12.14,63.8,0.0,deterministic_fixed,,,EV_016.txt
+EV_017,BYD,ATTO 3,greedy,FCS_3,fcs,FCS_3,9.33,56.83,15.25,79.9,0.0,deterministic_fixed,,,EV_017.txt
+EV_018,BYD,Seal 82.5 kWh RWD Design,greedy,FCS_2,fcs,FCS_2,30.19,70.15,21.84,66.5,0.0,deterministic_fixed,,,EV_018.txt

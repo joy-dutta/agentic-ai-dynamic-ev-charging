@@ -1,0 +1,49 @@
+DETERMINISTIC VS LLM SATISFACTION COMPARISON
+========================================================================
+Operator policy: revenue
+EV count: 10
+
+Deterministic baseline:
+- Average satisfaction: 85.8/100
+- Average wait: 12.47 min
+- Choices by resource: {'fcs': 10}
+
+LLM-assisted run:
+- Average satisfaction: 96.8/100
+- Average wait: 2.47 min
+- Choices by resource: {'fcs': 10}
+- EV choices accepted from LLM: 10 of 10
+- Average satisfaction delta: 11.0 points
+
+Why an LLM may improve satisfaction:
+- The deterministic run follows a fixed scoring rule.
+- The LLM Operator can request earlier MCV deployment when the written context suggests future congestion relief.
+- The LLM sees the EV's written situation plus all feasible option metrics.
+- It can override the deterministic rank-1 option when the written context suggests a better satisfaction tradeoff.
+- The LLM is still bounded: it can only choose an existing feasible option.
+- A higher LLM score is expected when the language context helps it avoid a narrow fixed-score choice, but the result is measured, not assumed.
+
+How EV satisfaction is calculated:
+- This is the EV user's satisfaction score, not operator revenue.
+- The same satisfaction formula is used for the deterministic and LLM-assisted runs.
+- time_utility = min(1, best_total_time / chosen_total_time).
+- cost_utility = min(1, best_cost / chosen_cost).
+- wait_utility = exp(-max(0, chosen_wait - best_wait) / 10).
+- reliability_utility = 1 when the reservation is feasible, otherwise 0.
+- time_optimized weights: time 0.55, cost 0.15, wait 0.20, reliability 0.10.
+- cost_optimized weights: time 0.15, cost 0.60, wait 0.15, reliability 0.10.
+- greedy weights: time 0.35, cost 0.30, wait 0.20, reliability 0.15.
+- final_satisfaction = 100 * weighted utility.
+- satisfaction_delta = LLM satisfaction - deterministic satisfaction for the same EV.
+
+Per-EV comparison:
+- EV_001 time_optimized: deterministic=FCS_3 (89.8/100), llm=FCS_1 (93.1/100, source=llm), delta=3.3
+- EV_002 time_optimized: deterministic=FCS_2 (100.0/100), llm=FCS_2 (100.0/100, source=llm), delta=0.0
+- EV_003 cost_optimized: deterministic=FCS_1 (89.7/100), llm=FCS_3 (100.0/100, source=llm), delta=10.3
+- EV_004 cost_optimized: deterministic=FCS_2 (92.6/100), llm=FCS_2 (92.6/100, source=llm), delta=0.0
+- EV_005 greedy: deterministic=FCS_2 (100.0/100), llm=FCS_2 (100.0/100, source=llm), delta=0.0
+- EV_006 greedy: deterministic=FCS_1 (72.9/100), llm=FCS_2 (97.1/100, source=llm), delta=24.2
+- EV_007 greedy: deterministic=FCS_2 (88.0/100), llm=FCS_1 (94.2/100, source=llm), delta=6.2
+- EV_008 greedy: deterministic=FCS_2 (79.3/100), llm=FCS_3 (100.0/100, source=llm), delta=20.7
+- EV_009 greedy: deterministic=FCS_2 (75.6/100), llm=FCS_3 (95.8/100, source=llm), delta=20.2
+- EV_010 greedy: deterministic=FCS_2 (69.9/100), llm=FCS_2 (94.8/100, source=llm), delta=24.9

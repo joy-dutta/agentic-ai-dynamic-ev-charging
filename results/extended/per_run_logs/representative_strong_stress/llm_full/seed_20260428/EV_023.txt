@@ -1,0 +1,52 @@
+Flow Log for EV_023
+========================================================================
+Controller: llm_full
+Intent file: ev_intent_23
+Arrival minute: 22.00
+Vehicle: Tesla Model Y Long Range AWD
+EV strategy: cost_optimized
+Decision source: llm
+Situation: EV_023 is a Tesla Model Y Long Range AWD at location (5.99, 1.41) km. SoC is 27%, target SoC is 80%. The driver is price-sensitive and is willing to wait or detour if the monetary cost is lower.
+
+Operator Context
+------------------------------------------------------------------------
+Operator mode=revenue; target wait <= 10 min, ideal 5 min.
+Observed EV arrival: EV_023 at t=22.0 min, strategy=cost_optimized, energy_need=39.8 kWh.
+Projected FCS wait for EV_023 at FCS_1: 28.4 min before new MCV action.
+Projected FCS wait for EV_023 at FCS_2: 12.7 min before new MCV action.
+Projected FCS wait for EV_023 at FCS_3: 1.8 min before new MCV action.
+LLM Operator brain: Projected waits are low at FCS_3 (1.84 min) and moderate at FCS_2 (12.68 min), so no severe wait justifies deploying depot MCVs under revenue mode with low mcv_deployment_aggressiveness. Existing MCV is enroute to FCS_1, but its wait is highest (28.36 min), so no new depot MCV deployment recommended.
+LLM Operator brain requested no new MCV deployment.
+No new MCV deployment this minute; current capacity and policy threshold are used.
+
+Ranked Charging Options
+------------------------------------------------------------------------
+Rank 1: FCS_3
+  type=fcs, fcs_location=FCS_3, price=$0.42/kWh
+  travel=35.2 min, wait=1.8 min, service=19.3 min, total=56.3 min
+  cost=$16.72, estimated_satisfaction=100.0/100
+  score=16.7160, breakdown={'total_cost_usd': 16.72, 'price_per_kwh': 0.42, 'energy_needed_kwh': 39.8}
+Rank 2: FCS_1
+  type=fcs, fcs_location=FCS_1, price=$0.42/kWh
+  travel=9.2 min, wait=28.4 min, service=19.3 min, total=56.8 min
+  cost=$16.72, estimated_satisfaction=85.9/100
+  score=16.7160, breakdown={'total_cost_usd': 16.72, 'price_per_kwh': 0.42, 'energy_needed_kwh': 39.8}
+Rank 3: FCS_2
+  type=fcs, fcs_location=FCS_2, price=$0.42/kWh
+  travel=25.2 min, wait=12.7 min, service=19.3 min, total=57.1 min
+  cost=$16.72, estimated_satisfaction=89.9/100
+  score=16.7160, breakdown={'total_cost_usd': 16.72, 'price_per_kwh': 0.42, 'energy_needed_kwh': 39.8}
+Rank 4: MCV_1@FCS_1
+  type=mcv, fcs_location=FCS_1, price=$0.51/kWh
+  travel=9.2 min, wait=30.1 min, service=19.3 min, total=58.5 min
+  cost=$20.30, estimated_satisfaction=74.7/100
+  score=20.2980, breakdown={'total_cost_usd': 20.3, 'price_per_kwh': 0.51, 'energy_needed_kwh': 39.8}
+
+Final EV Decision
+------------------------------------------------------------------------
+Chosen option: FCS_3
+Charging starts at t=59.0 min and ends at t=78.3 min.
+Satisfaction score: 100.0/100
+Decision regret: 0.0/100
+LLM reason: FCS_3 offers the highest estimated satisfaction (100.0) with the lowest wait time (1.84 min) and the same cost as other options, aligning well with the cost-sensitive strategy and preference to avoid long waits.
+LLM confidence: 0.95

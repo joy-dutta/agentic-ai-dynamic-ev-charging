@@ -1,0 +1,70 @@
+Flow Log for EV_012
+========================================================================
+Controller: llm_ev_only
+Intent file: ev_intent_12
+Arrival minute: 11.00
+Vehicle: Tesla Model 3 Long Range AWD
+EV strategy: time_optimized
+Decision source: llm
+Situation: EV_012 is a Tesla Model 3 Long Range AWD at location (13.70, 1.58) km. SoC is 34%, target SoC is 77%. The driver is time-sensitive and wants to minimize travel, queue, and charging duration.
+
+Operator Context
+------------------------------------------------------------------------
+Operator mode=revenue; target wait <= 10 min, ideal 5 min.
+Observed EV arrival: EV_012 at t=11.0 min, strategy=time_optimized, energy_need=32.2 kWh.
+Projected FCS wait for EV_012 at FCS_1: 2.8 min before new MCV action.
+Projected FCS wait for EV_012 at FCS_2: 24.7 min before new MCV action.
+Projected FCS wait for EV_012 at FCS_3: 0.0 min before new MCV action.
+Deploy MCV_5 to FCS_2: depot-to-FCS travel=20.0 min, first service possible at t=31.0.
+
+Ranked Charging Options
+------------------------------------------------------------------------
+Rank 1: MCV_4@FCS_2
+  type=mcv, fcs_location=FCS_2, price=$0.51/kWh
+  travel=9.4 min, wait=9.6 min, service=15.5 min, total=34.5 min
+  cost=$16.42, estimated_satisfaction=85.0/100
+  score=34.4600, breakdown={'total_time_min': 34.46, 'wait_time_min': 9.56, 'travel_time_min': 9.44, 'service_time_min': 15.46}
+Rank 2: MCV_5@FCS_2
+  type=mcv, fcs_location=FCS_2, price=$0.51/kWh
+  travel=9.4 min, wait=10.6 min, service=15.5 min, total=35.5 min
+  cost=$16.42, estimated_satisfaction=82.8/100
+  score=35.4600, breakdown={'total_time_min': 35.46, 'wait_time_min': 10.56, 'travel_time_min': 9.44, 'service_time_min': 15.46}
+Rank 3: MCV_1@FCS_1
+  type=mcv, fcs_location=FCS_1, price=$0.51/kWh
+  travel=24.2 min, wait=0.0 min, service=15.5 min, total=39.7 min
+  cost=$16.42, estimated_satisfaction=90.1/100
+  score=39.7000, breakdown={'total_time_min': 39.7, 'wait_time_min': 0.0, 'travel_time_min': 24.24, 'service_time_min': 15.46}
+Rank 4: MCV_2@FCS_1
+  type=mcv, fcs_location=FCS_1, price=$0.51/kWh
+  travel=24.2 min, wait=0.0 min, service=15.5 min, total=39.7 min
+  cost=$16.42, estimated_satisfaction=90.1/100
+  score=39.7000, breakdown={'total_time_min': 39.7, 'wait_time_min': 0.0, 'travel_time_min': 24.24, 'service_time_min': 15.46}
+Rank 5: FCS_1
+  type=fcs, fcs_location=FCS_1, price=$0.42/kWh
+  travel=24.2 min, wait=2.8 min, service=15.5 min, total=42.5 min
+  cost=$13.52, estimated_satisfaction=84.8/100
+  score=42.4600, breakdown={'total_time_min': 42.46, 'wait_time_min': 2.76, 'travel_time_min': 24.24, 'service_time_min': 15.46}
+Rank 6: FCS_2
+  type=fcs, fcs_location=FCS_2, price=$0.42/kWh
+  travel=9.4 min, wait=24.7 min, service=15.5 min, total=49.6 min
+  cost=$13.52, estimated_satisfaction=64.9/100
+  score=49.5900, breakdown={'total_time_min': 49.59, 'wait_time_min': 24.69, 'travel_time_min': 9.44, 'service_time_min': 15.46}
+Rank 7: FCS_3
+  type=fcs, fcs_location=FCS_3, price=$0.42/kWh
+  travel=34.2 min, wait=0.0 min, service=15.5 min, total=49.7 min
+  cost=$13.52, estimated_satisfaction=83.1/100
+  score=49.7000, breakdown={'total_time_min': 49.7, 'wait_time_min': 0.0, 'travel_time_min': 34.24, 'service_time_min': 15.46}
+Rank 8: MCV_3@FCS_3
+  type=mcv, fcs_location=FCS_3, price=$0.51/kWh
+  travel=34.2 min, wait=0.0 min, service=15.5 min, total=49.7 min
+  cost=$16.42, estimated_satisfaction=80.5/100
+  score=49.7000, breakdown={'total_time_min': 49.7, 'wait_time_min': 0.0, 'travel_time_min': 34.24, 'service_time_min': 15.46}
+
+Final EV Decision
+------------------------------------------------------------------------
+Chosen option: MCV_1@FCS_1
+Charging starts at t=35.2 min and ends at t=50.7 min.
+Satisfaction score: 90.1/100
+Decision regret: 34.4/100
+LLM reason: Although MCV_4@FCS_2 is ranked 1 with good total time, MCV_1@FCS_1 offers the highest estimated satisfaction (90.1) due to zero wait time despite longer travel. The EV is time-sensitive but values no wait and reliable reservation, making MCV_1@FCS_1 optimal for maximizing satisfaction.
+LLM confidence: 0.95

@@ -1,0 +1,45 @@
+Flow Log for EV_012
+========================================================================
+Controller: llm_operator_only
+Intent file: ev_intent_12
+Arrival minute: 11.00
+Vehicle: Tesla Model 3 Long Range AWD
+EV strategy: time_optimized
+Decision source: llm_operator_only
+Situation: EV_012 is a Tesla Model 3 Long Range AWD at location (13.70, 1.58) km. SoC is 34%, target SoC is 77%. The driver is time-sensitive and wants to minimize travel, queue, and charging duration.
+
+Operator Context
+------------------------------------------------------------------------
+Operator mode=revenue; target wait <= 10 min, ideal 5 min.
+Observed EV arrival: EV_012 at t=11.0 min, strategy=time_optimized, energy_need=32.2 kWh.
+Projected FCS wait for EV_012 at FCS_1: 10.6 min before new MCV action.
+Projected FCS wait for EV_012 at FCS_2: 24.7 min before new MCV action.
+Projected FCS wait for EV_012 at FCS_3: 0.0 min before new MCV action.
+LLM Operator brain: Projected waits are low (0 min to 10.62 min), and all FCS have available ports with no queue. Given the revenue mode and low mcv deployment aggressiveness, deploying depot MCVs is not justified to protect premium MCV economics.
+LLM Operator brain requested no new MCV deployment.
+No new MCV deployment this minute; current capacity and policy threshold are used.
+
+Ranked Charging Options
+------------------------------------------------------------------------
+Rank 1: FCS_2
+  type=fcs, fcs_location=FCS_2, price=$0.42/kWh
+  travel=9.4 min, wait=24.7 min, service=15.5 min, total=49.6 min
+  cost=$13.52, estimated_satisfaction=81.7/100
+  score=49.5900, breakdown={'total_time_min': 49.59, 'wait_time_min': 24.69, 'travel_time_min': 9.44, 'service_time_min': 15.46}
+Rank 2: FCS_3
+  type=fcs, fcs_location=FCS_3, price=$0.42/kWh
+  travel=34.2 min, wait=0.0 min, service=15.5 min, total=49.7 min
+  cost=$13.52, estimated_satisfaction=99.9/100
+  score=49.7000, breakdown={'total_time_min': 49.7, 'wait_time_min': 0.0, 'travel_time_min': 34.24, 'service_time_min': 15.46}
+Rank 3: FCS_1
+  type=fcs, fcs_location=FCS_1, price=$0.42/kWh
+  travel=24.2 min, wait=10.6 min, service=15.5 min, total=50.3 min
+  cost=$13.52, estimated_satisfaction=86.1/100
+  score=50.3200, breakdown={'total_time_min': 50.32, 'wait_time_min': 10.62, 'travel_time_min': 24.24, 'service_time_min': 15.46}
+
+Final EV Decision
+------------------------------------------------------------------------
+Chosen option: FCS_3
+Charging starts at t=45.2 min and ends at t=60.7 min.
+Satisfaction score: 99.9/100
+Decision regret: 15.1/100

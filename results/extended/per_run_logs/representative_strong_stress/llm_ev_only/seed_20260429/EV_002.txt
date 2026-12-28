@@ -1,0 +1,45 @@
+Flow Log for EV_002
+========================================================================
+Controller: llm_ev_only
+Intent file: ev_intent_02
+Arrival minute: 1.00
+Vehicle: Tesla Model 3 Long Range AWD
+EV strategy: time_optimized
+Decision source: llm
+Situation: EV_002 is a Tesla Model 3 Long Range AWD at location (17.95, 8.35) km. SoC is 16%, target SoC is 81%. The driver is time-sensitive and wants to minimize travel, queue, and charging duration.
+
+Operator Context
+------------------------------------------------------------------------
+Operator mode=revenue; target wait <= 10 min, ideal 5 min.
+Observed EV arrival: EV_002 at t=1.0 min, strategy=time_optimized, energy_need=48.8 kWh.
+Projected FCS wait for EV_002 at FCS_1: 0.0 min before new MCV action.
+Projected FCS wait for EV_002 at FCS_2: 0.0 min before new MCV action.
+Projected FCS wait for EV_002 at FCS_3: 0.0 min before new MCV action.
+No new MCV deployment this minute; current capacity and policy threshold are used.
+
+Ranked Charging Options
+------------------------------------------------------------------------
+Rank 1: FCS_2
+  type=fcs, fcs_location=FCS_2, price=$0.42/kWh
+  travel=12.6 min, wait=0.0 min, service=23.4 min, total=36.0 min
+  cost=$20.50, estimated_satisfaction=100.0/100
+  score=36.0200, breakdown={'total_time_min': 36.02, 'wait_time_min': 0.0, 'travel_time_min': 12.6, 'service_time_min': 23.42}
+Rank 2: FCS_3
+  type=fcs, fcs_location=FCS_3, price=$0.42/kWh
+  travel=29.2 min, wait=0.0 min, service=23.4 min, total=52.6 min
+  cost=$20.50, estimated_satisfaction=82.6/100
+  score=52.6200, breakdown={'total_time_min': 52.62, 'wait_time_min': 0.0, 'travel_time_min': 29.2, 'service_time_min': 23.42}
+Rank 3: FCS_1
+  type=fcs, fcs_location=FCS_1, price=$0.42/kWh
+  travel=32.6 min, wait=0.0 min, service=23.4 min, total=56.0 min
+  cost=$20.50, estimated_satisfaction=80.4/100
+  score=56.0200, breakdown={'total_time_min': 56.02, 'wait_time_min': 0.0, 'travel_time_min': 32.6, 'service_time_min': 23.42}
+
+Final EV Decision
+------------------------------------------------------------------------
+Chosen option: FCS_2
+Charging starts at t=13.6 min and ends at t=37.0 min.
+Satisfaction score: 100.0/100
+Decision regret: 0.0/100
+LLM reason: FCS_2 offers the shortest total time (36.02 min) with zero wait, aligning with the EV's time-optimized strategy and highest estimated satisfaction (100.0).
+LLM confidence: 1.00

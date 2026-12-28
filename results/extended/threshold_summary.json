@@ -1,0 +1,8 @@
+{
+  "first_count_mcv_selected": 10,
+  "first_count_mcv_dispatch": 10,
+  "threshold_scenario": "stage1_ev10_ia60",
+  "strong_stress_scenario": "stage1_ev30_ia60",
+  "fallback_burst_stage_needed": false,
+  "fallback_outage_stage_needed": false
+}

@@ -1,0 +1,31 @@
+ev_id,brand,model,strategy,chosen_option,resource_type,fcs_location,wait_min,total_time_min,cost_usd,satisfaction,decision_regret,decision_source,llm_confidence,llm_reason,log_path
+EV_001,Tesla,Model Y Long Range AWD,time_optimized,FCS_2,fcs,FCS_2,0.0,45.13,20.16,100.0,0.0,deterministic_satisfaction,,,EV_001.txt
+EV_002,Tesla,Model 3 Long Range AWD,time_optimized,FCS_2,fcs,FCS_2,5.12,32.28,15.12,96.0,0.0,deterministic_satisfaction,,,EV_002.txt
+EV_003,Tesla,Model Y Long Range AWD,cost_optimized,FCS_2,fcs,FCS_2,0.0,51.26,19.24,97.9,0.0,deterministic_satisfaction,,,EV_003.txt
+EV_004,Tesla,Model 3 Long Range AWD,cost_optimized,FCS_1,fcs,FCS_1,0.0,42.86,14.78,99.0,0.0,deterministic_satisfaction,,,EV_004.txt
+EV_005,Tesla,Model S Long Range,greedy,FCS_3,fcs,FCS_3,0.0,55.04,25.54,94.5,91.5,deterministic_satisfaction,,,EV_005.txt
+EV_006,BYD,Seal 82.5 kWh RWD Design,greedy,FCS_2,fcs,FCS_2,0.0,54.88,15.96,95.5,29.5,deterministic_satisfaction,,,EV_006.txt
+EV_007,BYD,ATTO 3,greedy,FCS_2,fcs,FCS_2,0.0,48.84,10.67,94.7,14.0,deterministic_satisfaction,,,EV_007.txt
+EV_008,BYD,Seal 82.5 kWh RWD Design,greedy,FCS_3,fcs,FCS_3,0.0,52.74,17.3,94.0,30.1,deterministic_satisfaction,,,EV_008.txt
+EV_009,Geely,EX5,greedy,FCS_3,fcs,FCS_3,0.0,43.68,9.87,91.3,34.0,deterministic_satisfaction,,,EV_009.txt
+EV_010,Volkswagen,ID.4 Pro,greedy,MCV_3@FCS_3,mcv,FCS_3,7.22,24.65,14.94,84.4,54.2,deterministic_satisfaction,,,EV_010.txt
+EV_011,Tesla,Model Y Long Range AWD,time_optimized,MCV_3@FCS_3,mcv,FCS_3,0.0,28.04,15.3,97.4,0.0,deterministic_satisfaction,,,EV_011.txt
+EV_012,Tesla,Model 3 Long Range AWD,time_optimized,MCV_1@FCS_1,mcv,FCS_1,0.0,39.7,16.42,91.5,29.8,deterministic_satisfaction,,,EV_012.txt
+EV_013,Tesla,Model Y Long Range AWD,cost_optimized,MCV_4@FCS_3,mcv,FCS_3,0.0,30.12,15.71,89.4,100.0,deterministic_satisfaction,,,EV_013.txt
+EV_014,Tesla,Model 3 Long Range AWD,cost_optimized,FCS_1,fcs,FCS_1,1.04,48.76,20.79,96.4,0.0,deterministic_satisfaction,,,EV_014.txt
+EV_015,Tesla,Model S Long Range,greedy,MCV_1@FCS_1,mcv,FCS_1,0.0,33.04,22.29,94.7,53.7,deterministic_satisfaction,,,EV_015.txt
+EV_016,BYD,Seal 82.5 kWh RWD Design,greedy,MCV_2@FCS_1,mcv,FCS_1,0.0,43.34,23.15,94.7,55.0,deterministic_satisfaction,,,EV_016.txt
+EV_017,BYD,ATTO 3,greedy,MCV_2@FCS_1,mcv,FCS_1,0.0,46.98,18.51,93.7,70.7,deterministic_satisfaction,,,EV_017.txt
+EV_018,BYD,Seal 82.5 kWh RWD Design,greedy,MCV_5@FCS_2,mcv,FCS_2,0.0,38.3,19.79,94.7,84.2,deterministic_satisfaction,,,EV_018.txt
+EV_019,Geely,EX5,greedy,FCS_3,fcs,FCS_3,0.0,48.1,9.37,84.7,27.5,deterministic_satisfaction,,,EV_019.txt
+EV_020,Volkswagen,ID.4 Pro,greedy,MCV_4@FCS_3,mcv,FCS_3,0.0,31.38,18.87,94.7,55.3,deterministic_satisfaction,,,EV_020.txt
+EV_021,Tesla,Model Y Long Range AWD,time_optimized,MCV_3@FCS_3,mcv,FCS_3,0.47,34.7,22.18,96.4,0.0,deterministic_satisfaction,,,EV_021.txt
+EV_022,Tesla,Model 3 Long Range AWD,time_optimized,MCV_3@FCS_3,mcv,FCS_3,0.0,41.36,21.01,97.4,0.0,deterministic_satisfaction,,,EV_022.txt
+EV_023,Tesla,Model Y Long Range AWD,cost_optimized,FCS_2,fcs,FCS_2,0.0,44.46,16.72,99.3,0.0,deterministic_satisfaction,,,EV_023.txt
+EV_024,Tesla,Model 3 Long Range AWD,cost_optimized,FCS_2,fcs,FCS_2,0.0,50.68,12.89,95.0,0.0,deterministic_satisfaction,,,EV_024.txt
+EV_025,Tesla,Model S Long Range,greedy,MCV_5@FCS_2,mcv,FCS_2,0.0,27.91,17.9,94.7,54.6,deterministic_satisfaction,,,EV_025.txt
+EV_026,BYD,Seal 82.5 kWh RWD Design,greedy,FCS_1,fcs,FCS_1,0.56,42.26,15.58,96.5,5.4,deterministic_satisfaction,,,EV_026.txt
+EV_027,BYD,ATTO 3,greedy,MCV_6@FCS_2,mcv,FCS_2,0.0,50.64,19.74,93.4,87.0,deterministic_satisfaction,,,EV_027.txt
+EV_028,BYD,Seal 82.5 kWh RWD Design,greedy,FCS_1,fcs,FCS_1,0.42,50.54,22.18,96.6,0.0,deterministic_satisfaction,,,EV_028.txt
+EV_029,Geely,EX5,greedy,MCV_6@FCS_2,mcv,FCS_2,0.0,32.62,13.52,94.7,71.6,deterministic_satisfaction,,,EV_029.txt
+EV_030,Volkswagen,ID.4 Pro,greedy,FCS_3,fcs,FCS_3,0.0,41.85,13.57,93.6,22.6,deterministic_satisfaction,,,EV_030.txt

@@ -1,0 +1,58 @@
+EV Charging Multi-Agent Fleet Simulation
+========================================================================
+Run label: extended_eval\per_run_logs\representative_strong_stress\llm_full\seed_20260427
+Area: 20 x 20 km Manhattan grid
+Operator policy: revenue
+FCS count: 3 | MCV count: 6 | EV requests: 30
+Target wait: ideal <= 5 min, acceptable <= 10 min
+
+Assumptions:
+- FCS charging hardware is modeled as 4 x 180 kW DC fast-charge ports.
+- MCVs are modeled after modern battery-backed mobile chargers: 300 kWh onboard energy, 2 x 125 kW ports.
+- Charging service time uses EV average 10-80% DC charging power when available, capped by the resource port power.
+- Road distance uses Manhattan distance in a 20 x 20 km grid; travel speed is 30 km/h.
+- MCV minimum reserve is 20 kWh; an MCV rejects a reservation if accepting it would violate that reserve.
+
+EV_001 | Tesla Model Y Long Range AWD | strategy=time_optimized | chose=FCS_1 | source=llm | wait=1.1 min | total=46.1 min | cost=$15.75 | satisfaction=93.1
+EV_002 | Tesla Model 3 Long Range AWD | strategy=time_optimized | chose=FCS_2 | source=llm | wait=0.0 min | total=35.9 min | cost=$16.38 | satisfaction=100.0
+EV_003 | Tesla Model Y Long Range AWD | strategy=cost_optimized | chose=FCS_3 | source=llm | wait=0.0 min | total=40.0 min | cost=$13.23 | satisfaction=100.0
+EV_004 | Tesla Model 3 Long Range AWD | strategy=cost_optimized | chose=FCS_2 | source=llm | wait=7.0 min | total=28.8 min | cost=$13.86 | satisfaction=92.6
+EV_005 | Tesla Model S Long Range | strategy=greedy | chose=FCS_2 | source=llm | wait=1.0 min | total=40.3 min | cost=$25.54 | satisfaction=100.0
+EV_006 | BYD Seal 82.5 kWh RWD Design | strategy=greedy | chose=FCS_2 | source=llm | wait=0.0 min | total=54.8 min | cost=$17.68 | satisfaction=97.1
+EV_007 | BYD ATTO 3 | strategy=greedy | chose=FCS_1 | source=llm | wait=1.2 min | total=60.6 min | cost=$14.24 | satisfaction=94.2
+EV_008 | BYD Seal 82.5 kWh RWD Design | strategy=greedy | chose=FCS_3 | source=llm | wait=0.0 min | total=45.5 min | cost=$14.91 | satisfaction=100.0
+EV_009 | Geely EX5 | strategy=greedy | chose=FCS_3 | source=llm | wait=0.0 min | total=48.7 min | cost=$12.64 | satisfaction=95.8
+EV_010 | Volkswagen ID.4 Pro | strategy=greedy | chose=FCS_2 | source=llm | wait=14.4 min | total=40.5 min | cost=$14.87 | satisfaction=94.8
+EV_011 | Tesla Model Y Long Range AWD | strategy=time_optimized | chose=FCS_3 | source=llm | wait=9.3 min | total=50.4 min | cost=$16.04 | satisfaction=94.5
+EV_012 | Tesla Model 3 Long Range AWD | strategy=time_optimized | chose=FCS_2 | source=llm | wait=0.0 min | total=45.2 min | cost=$14.78 | satisfaction=100.0
+EV_013 | Tesla Model Y Long Range AWD | strategy=cost_optimized | chose=FCS_2 | source=llm | wait=6.3 min | total=49.7 min | cost=$15.12 | satisfaction=92.9
+EV_014 | Tesla Model 3 Long Range AWD | strategy=cost_optimized | chose=FCS_3 | source=llm | wait=7.5 min | total=47.6 min | cost=$14.49 | satisfaction=100.0
+EV_015 | Tesla Model S Long Range | strategy=greedy | chose=FCS_1 | source=llm | wait=4.8 min | total=55.0 min | cost=$25.16 | satisfaction=100.0
+EV_016 | BYD Seal 82.5 kWh RWD Design | strategy=greedy | chose=FCS_3 | source=llm | wait=3.8 min | total=54.8 min | cost=$12.14 | satisfaction=95.9
+EV_017 | BYD ATTO 3 | strategy=greedy | chose=FCS_1 | source=llm | wait=1.8 min | total=60.8 min | cost=$15.25 | satisfaction=100.0
+EV_018 | BYD Seal 82.5 kWh RWD Design | strategy=greedy | chose=FCS_3 | source=llm | wait=4.9 min | total=70.9 min | cost=$21.84 | satisfaction=96.5
+EV_019 | Geely EX5 | strategy=greedy | chose=FCS_2 | source=llm | wait=0.0 min | total=49.5 min | cost=$11.89 | satisfaction=100.0
+EV_020 | Volkswagen ID.4 Pro | strategy=greedy | chose=FCS_2 | source=llm | wait=0.0 min | total=57.5 min | cost=$14.24 | satisfaction=95.4
+EV_021 | Tesla Model Y Long Range AWD | strategy=time_optimized | chose=FCS_1 | source=llm | wait=7.1 min | total=55.2 min | cost=$20.16 | satisfaction=100.0
+EV_022 | Tesla Model 3 Long Range AWD | strategy=time_optimized | chose=FCS_3 | source=llm | wait=2.9 min | total=61.0 min | cost=$18.90 | satisfaction=99.4
+EV_023 | Tesla Model Y Long Range AWD | strategy=cost_optimized | chose=FCS_3 | source=llm | wait=7.2 min | total=56.4 min | cost=$15.46 | satisfaction=99.8
+EV_024 | Tesla Model 3 Long Range AWD | strategy=cost_optimized | chose=FCS_2 | source=llm | wait=9.7 min | total=57.3 min | cost=$17.93 | satisfaction=100.0
+EV_025 | Tesla Model S Long Range | strategy=greedy | chose=FCS_2 | source=llm | wait=8.8 min | total=54.9 min | cost=$17.98 | satisfaction=100.0
+EV_026 | BYD Seal 82.5 kWh RWD Design | strategy=greedy | chose=FCS_1 | source=llm | wait=22.3 min | total=66.4 min | cost=$17.30 | satisfaction=100.0
+EV_027 | BYD ATTO 3 | strategy=greedy | chose=FCS_1 | source=llm | wait=1.9 min | total=69.1 min | cost=$12.98 | satisfaction=99.3
+EV_028 | BYD Seal 82.5 kWh RWD Design | strategy=greedy | chose=FCS_2 | source=llm | wait=0.0 min | total=75.7 min | cost=$20.45 | satisfaction=98.3
+EV_029 | Geely EX5 | strategy=greedy | chose=FCS_3 | source=llm | wait=15.1 min | total=56.7 min | cost=$9.87 | satisfaction=100.0
+EV_030 | Volkswagen ID.4 Pro | strategy=greedy | chose=FCS_1 | source=llm | wait=8.2 min | total=66.6 min | cost=$17.14 | satisfaction=100.0
+
+Final Summary
+========================================================================
+Operator policy: revenue
+EVs served/reserved: 30
+MCVs deployed: 0 of 6
+Average wait: 4.87 min
+Maximum wait: 22.25 min
+Average satisfaction: 98.0/100
+Choices by resource type: {'fcs': 30}
+Choices by EV strategy: {'time_optimized': 6, 'cost_optimized': 6, 'greedy': 18}
+
+Per-EV logs directory: .

@@ -1,0 +1,52 @@
+Flow Log for EV_027
+========================================================================
+Controller: llm_full
+Intent file: ev_intent_27
+Arrival minute: 26.00
+Vehicle: BYD ATTO 3
+EV strategy: greedy
+Decision source: llm
+Situation: EV_027 is a BYD ATTO 3 at location (9.56, 8.53) km. SoC is 17%, target SoC is 81%. The driver is pragmatic and chooses the best immediate weighted tradeoff across time, price, distance, and MCV suitability.
+
+Operator Context
+------------------------------------------------------------------------
+Operator mode=revenue; target wait <= 10 min, ideal 5 min.
+Observed EV arrival: EV_027 at t=26.0 min, strategy=greedy, energy_need=38.7 kWh.
+Projected FCS wait for EV_027 at FCS_1: 18.6 min before new MCV action.
+Projected FCS wait for EV_027 at FCS_2: 25.0 min before new MCV action.
+Projected FCS wait for EV_027 at FCS_3: 20.9 min before new MCV action.
+LLM Operator brain: Projected waits at all FCS locations are moderate and no severe congestion is present. Existing MCVs are mostly in depot or enroute, and aggressive MCV deployment is low per policy knobs. To protect premium MCV economics under revenue mode, no new depot MCV deployment is recommended now.
+LLM Operator brain requested no new MCV deployment.
+No new MCV deployment this minute; current capacity and policy threshold are used.
+
+Ranked Charging Options
+------------------------------------------------------------------------
+Rank 1: FCS_3
+  type=fcs, fcs_location=FCS_3, price=$0.42/kWh
+  travel=13.8 min, wait=20.9 min, service=32.7 min, total=67.4 min
+  cost=$16.25, estimated_satisfaction=95.9/100
+  score=0.0000, breakdown={'norm_time': 0.0, 'norm_cost': 0.0, 'norm_distance': 0.0, 'w_time': 0.211, 'w_price': 0.602, 'w_distance': 0.187, 'mcv_adjustment': 0.0, 'final_score': 0.0}
+Rank 2: FCS_1
+  type=fcs, fcs_location=FCS_1, price=$0.42/kWh
+  travel=16.2 min, wait=18.6 min, service=32.7 min, total=67.5 min
+  cost=$16.25, estimated_satisfaction=100.0/100
+  score=0.1085, breakdown={'norm_time': 0.007, 'norm_cost': 0.0, 'norm_distance': 0.573, 'w_time': 0.211, 'w_price': 0.602, 'w_distance': 0.187, 'mcv_adjustment': 0.0, 'final_score': 0.1085}
+Rank 3: FCS_2
+  type=fcs, fcs_location=FCS_2, price=$0.42/kWh
+  travel=17.9 min, wait=25.0 min, service=32.7 min, total=75.6 min
+  cost=$16.25, estimated_satisfaction=86.8/100
+  score=0.3976, breakdown={'norm_time': 1.0, 'norm_cost': 0.0, 'norm_distance': 1.0, 'w_time': 0.211, 'w_price': 0.602, 'w_distance': 0.187, 'mcv_adjustment': 0.0, 'final_score': 0.3976}
+Rank 4: MCV_1@FCS_1
+  type=mcv, fcs_location=FCS_1, price=$0.51/kWh
+  travel=16.2 min, wait=19.1 min, service=32.7 min, total=67.9 min
+  cost=$19.74, estimated_satisfaction=93.5/100
+  score=0.7533, breakdown={'norm_time': 0.066, 'norm_cost': 1.0, 'norm_distance': 0.573, 'w_time': 0.211, 'w_price': 0.602, 'w_distance': 0.187, 'mcv_adjustment': 0.03, 'final_score': 0.7533}
+
+Final EV Decision
+------------------------------------------------------------------------
+Chosen option: FCS_1
+Charging starts at t=60.8 min and ends at t=93.5 min.
+Satisfaction score: 100.0/100
+Decision regret: 14.4/100
+LLM reason: FCS_1 offers the highest estimated satisfaction (100.0) despite a slightly longer travel distance and wait time compared to FCS_3. The EV's pragmatic greedy strategy aligns with maximizing immediate weighted tradeoff, and FCS_1 balances time, cost, and distance best under revenue mode.
+LLM confidence: 0.95

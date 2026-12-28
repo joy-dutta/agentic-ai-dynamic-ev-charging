@@ -1,0 +1,165 @@
+{
+  "timestamp": "2026-04-30T13:06:54",
+  "controller_names": [
+    "deterministic_fixed",
+    "deterministic_satisfaction",
+    "llm_full",
+    "llm_operator_only",
+    "llm_ev_only"
+  ],
+  "sweep_seed": 20260427,
+  "representative_seeds": [
+    20260427,
+    20260428,
+    20260429
+  ],
+  "stage1_ev_counts": [
+    10,
+    12,
+    14,
+    16,
+    18,
+    20,
+    22,
+    24,
+    26,
+    28,
+    30
+  ],
+  "stage2_ev_counts": [
+    20,
+    24,
+    28,
+    30
+  ],
+  "primary_interarrival_sec": 60.0,
+  "burst_window_min": 10.0,
+  "scenarios": [
+    {
+      "scenario_id": "stage1_ev10_ia60",
+      "ev_count": 10,
+      "interarrival_sec": 60.0,
+      "stage": "stage1_primary_60_sec",
+      "burst_setting": "",
+      "outage_setting": "",
+      "fcs_outage_until_min": null
+    },
+    {
+      "scenario_id": "stage1_ev12_ia60",
+      "ev_count": 12,
+      "interarrival_sec": 60.0,
+      "stage": "stage1_primary_60_sec",
+      "burst_setting": "",
+      "outage_setting": "",
+      "fcs_outage_until_min": null
+    },
+    {
+      "scenario_id": "stage1_ev14_ia60",
+      "ev_count": 14,
+      "interarrival_sec": 60.0,
+      "stage": "stage1_primary_60_sec",
+      "burst_setting": "",
+      "outage_setting": "",
+      "fcs_outage_until_min": null
+    },
+    {
+      "scenario_id": "stage1_ev16_ia60",
+      "ev_count": 16,
+      "interarrival_sec": 60.0,
+      "stage": "stage1_primary_60_sec",
+      "burst_setting": "",
+      "outage_setting": "",
+      "fcs_outage_until_min": null
+    },
+    {
+      "scenario_id": "stage1_ev18_ia60",
+      "ev_count": 18,
+      "interarrival_sec": 60.0,
+      "stage": "stage1_primary_60_sec",
+      "burst_setting": "",
+      "outage_setting": "",
+      "fcs_outage_until_min": null
+    },
+    {
+      "scenario_id": "stage1_ev20_ia60",
+      "ev_count": 20,
+      "interarrival_sec": 60.0,
+      "stage": "stage1_primary_60_sec",
+      "burst_setting": "",
+      "outage_setting": "",
+      "fcs_outage_until_min": null
+    },
+    {
+      "scenario_id": "stage1_ev22_ia60",
+      "ev_count": 22,
+      "interarrival_sec": 60.0,
+      "stage": "stage1_primary_60_sec",
+      "burst_setting": "",
+      "outage_setting": "",
+      "fcs_outage_until_min": null
+    },
+    {
+      "scenario_id": "stage1_ev24_ia60",
+      "ev_count": 24,
+      "interarrival_sec": 60.0,
+      "stage": "stage1_primary_60_sec",
+      "burst_setting": "",
+      "outage_setting": "",
+      "fcs_outage_until_min": null
+    },
+    {
+      "scenario_id": "stage1_ev26_ia60",
+      "ev_count": 26,
+      "interarrival_sec": 60.0,
+      "stage": "stage1_primary_60_sec",
+      "burst_setting": "",
+      "outage_setting": "",
+      "fcs_outage_until_min": null
+    },
+    {
+      "scenario_id": "stage1_ev28_ia60",
+      "ev_count": 28,
+      "interarrival_sec": 60.0,
+      "stage": "stage1_primary_60_sec",
+      "burst_setting": "",
+      "outage_setting": "",
+      "fcs_outage_until_min": null
+    },
+    {
+      "scenario_id": "stage1_ev30_ia60",
+      "ev_count": 30,
+      "interarrival_sec": 60.0,
+      "stage": "stage1_primary_60_sec",
+      "burst_setting": "",
+      "outage_setting": "",
+      "fcs_outage_until_min": null
+    },
+    {
+      "scenario_id": "representative_routine_ev10_ia60",
+      "ev_count": 10,
+      "interarrival_sec": 60.0,
+      "stage": "stage3_representative",
+      "burst_setting": "",
+      "outage_setting": "",
+      "fcs_outage_until_min": null
+    },
+    {
+      "scenario_id": "representative_hybrid_threshold",
+      "ev_count": 10,
+      "interarrival_sec": 60.0,
+      "stage": "stage3_representative",
+      "burst_setting": "",
+      "outage_setting": "",
+      "fcs_outage_until_min": null
+    },
+    {
+      "scenario_id": "representative_strong_stress",
+      "ev_count": 30,
+      "interarrival_sec": 60.0,
+      "stage": "stage3_representative",
+      "burst_setting": "",
+      "outage_setting": "",
+      "fcs_outage_until_min": null
+    }
+  ]
+}

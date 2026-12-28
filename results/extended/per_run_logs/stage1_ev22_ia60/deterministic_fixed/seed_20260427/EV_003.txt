@@ -1,0 +1,43 @@
+Flow Log for EV_003
+========================================================================
+Controller: deterministic_fixed
+Intent file: ev_intent_03
+Arrival minute: 2.00
+Vehicle: Tesla Model Y Long Range AWD
+EV strategy: cost_optimized
+Decision source: deterministic_fixed
+Situation: EV_003 is a Tesla Model Y Long Range AWD at location (2.71, 9.93) km. SoC is 35%, target SoC is 77%. The driver is price-sensitive and is willing to wait or detour if the monetary cost is lower.
+
+Operator Context
+------------------------------------------------------------------------
+Operator mode=revenue; target wait <= 10 min, ideal 5 min.
+Observed EV arrival: EV_003 at t=2.0 min, strategy=cost_optimized, energy_need=31.5 kWh.
+Projected FCS wait for EV_003 at FCS_1: 11.6 min before new MCV action.
+Projected FCS wait for EV_003 at FCS_2: 0.0 min before new MCV action.
+Projected FCS wait for EV_003 at FCS_3: 3.3 min before new MCV action.
+No new MCV deployment this minute; current capacity and policy threshold are used.
+
+Ranked Charging Options
+------------------------------------------------------------------------
+Rank 1: FCS_1
+  type=fcs, fcs_location=FCS_1, price=$0.42/kWh
+  travel=14.4 min, wait=11.6 min, service=15.2 min, total=41.2 min
+  cost=$13.23, estimated_satisfaction=89.7/100
+  score=13.2300, breakdown={'total_cost_usd': 13.23, 'price_per_kwh': 0.42, 'energy_needed_kwh': 31.5}
+Rank 2: FCS_3
+  type=fcs, fcs_location=FCS_3, price=$0.42/kWh
+  travel=24.7 min, wait=3.3 min, service=15.2 min, total=43.2 min
+  cost=$13.23, estimated_satisfaction=95.1/100
+  score=13.2300, breakdown={'total_cost_usd': 13.23, 'price_per_kwh': 0.42, 'energy_needed_kwh': 31.5}
+Rank 3: FCS_2
+  type=fcs, fcs_location=FCS_2, price=$0.42/kWh
+  travel=34.4 min, wait=0.0 min, service=15.2 min, total=49.7 min
+  cost=$13.23, estimated_satisfaction=97.5/100
+  score=13.2300, breakdown={'total_cost_usd': 13.23, 'price_per_kwh': 0.42, 'energy_needed_kwh': 31.5}
+
+Final EV Decision
+------------------------------------------------------------------------
+Chosen option: FCS_1
+Charging starts at t=28.0 min and ends at t=43.2 min.
+Satisfaction score: 89.7/100
+Decision regret: 0.0/100

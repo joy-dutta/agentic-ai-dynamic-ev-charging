@@ -1,0 +1,38 @@
+EV Charging Multi-Agent Fleet Simulation
+========================================================================
+Run label: extended_eval\per_run_logs\representative_hybrid_threshold\deterministic_fixed\seed_20260428
+Area: 20 x 20 km Manhattan grid
+Operator policy: revenue
+FCS count: 3 | MCV count: 6 | EV requests: 10
+Target wait: ideal <= 5 min, acceptable <= 10 min
+
+Assumptions:
+- FCS charging hardware is modeled as 4 x 180 kW DC fast-charge ports.
+- MCVs are modeled after modern battery-backed mobile chargers: 300 kWh onboard energy, 2 x 125 kW ports.
+- Charging service time uses EV average 10-80% DC charging power when available, capped by the resource port power.
+- Road distance uses Manhattan distance in a 20 x 20 km grid; travel speed is 30 km/h.
+- MCV minimum reserve is 20 kWh; an MCV rejects a reservation if accepting it would violate that reserve.
+
+EV_001 | Tesla Model Y Long Range AWD | strategy=time_optimized | chose=FCS_2 | source=deterministic_fixed | wait=0.0 min | total=45.1 min | cost=$20.16 | satisfaction=100.0
+EV_002 | Tesla Model 3 Long Range AWD | strategy=time_optimized | chose=FCS_2 | source=deterministic_fixed | wait=5.1 min | total=32.3 min | cost=$15.12 | satisfaction=96.0
+EV_003 | Tesla Model Y Long Range AWD | strategy=cost_optimized | chose=FCS_3 | source=deterministic_fixed | wait=11.4 min | total=44.2 min | cost=$19.24 | satisfaction=89.8
+EV_004 | Tesla Model 3 Long Range AWD | strategy=cost_optimized | chose=FCS_2 | source=deterministic_fixed | wait=7.1 min | total=33.9 min | cost=$14.78 | satisfaction=92.4
+EV_005 | Tesla Model S Long Range | strategy=greedy | chose=FCS_2 | source=deterministic_fixed | wait=14.5 min | total=46.3 min | cost=$25.54 | satisfaction=84.7
+EV_006 | BYD Seal 82.5 kWh RWD Design | strategy=greedy | chose=FCS_3 | source=deterministic_fixed | wait=2.9 min | total=47.8 min | cost=$15.96 | satisfaction=94.9
+EV_007 | BYD ATTO 3 | strategy=greedy | chose=FCS_1 | source=deterministic_fixed | wait=14.6 min | total=43.5 min | cost=$10.67 | satisfaction=84.6
+EV_008 | BYD Seal 82.5 kWh RWD Design | strategy=greedy | chose=FCS_1 | source=deterministic_fixed | wait=24.2 min | total=55.7 min | cost=$17.30 | satisfaction=75.1
+EV_009 | Geely EX5 | strategy=greedy | chose=FCS_1 | source=deterministic_fixed | wait=34.6 min | total=51.8 min | cost=$9.87 | satisfaction=68.5
+EV_010 | Volkswagen ID.4 Pro | strategy=greedy | chose=FCS_3 | source=deterministic_fixed | wait=24.2 min | total=41.6 min | cost=$12.31 | satisfaction=67.5
+
+Final Summary
+========================================================================
+Operator policy: revenue
+EVs served/reserved: 10
+MCVs deployed: 3 of 6
+Average wait: 13.88 min
+Maximum wait: 34.64 min
+Average satisfaction: 85.3/100
+Choices by resource type: {'fcs': 10}
+Choices by EV strategy: {'time_optimized': 2, 'cost_optimized': 2, 'greedy': 6}
+
+Per-EV logs directory: .
