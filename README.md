@@ -6,7 +6,7 @@
 
 ## What the paper asks
 
-A driver may ask for the fastest charge, while an operator may want to avoid an unnecessary mobile trip. An AI coordinator can help interpret those requests. It cannot decide that a charging port is free when it is not, or send a truck that does not have enough energy. In this work, the simulator checks which actions are feasible; the AI layer reads that set, chooses within it, and can explain the choice.
+A driver may ask for the fastest charge, while an operator wants to avoid an unnecessary mobile trip. Both priorities matter, but neither can free an occupied charging port or give a truck more energy. Can an AI coordinator account for those priorities and explain the decision without overriding what the chargers can actually do?
 
 ![Driver preference and operator intent inform a feasibility-first AI choice between fixed and mobile charging options.](figures/research_overview.png)
 
@@ -14,7 +14,7 @@ A driver may ask for the fastest charge, while an operator may want to avoid an 
 
 ## What we built
 
-The proof of concept separates physical calculations from the bounded LLM coordination layer. The operator role considers dispatch intent, while the EV role selects an eligible charging option to reflect driver preferences. The [experiment explanation](Experiment%20Documentation.md) describes both roles, the three controller modes and the satisfaction measure.
+In the proof of concept, the simulator checks which actions are feasible before the bounded large language model (LLM) layer makes a recommendation. The operator role considers whether to dispatch a mobile charger, while the EV role selects and explains an eligible option that reflects the driver's preference. This lets us ask what the AI layer adds when a choice that suits the driver is not necessarily the one with the shortest queue wait. The [experiment explanation](Experiment%20Documentation.md) describes both roles, the three controller modes and the satisfaction measure.
 
 ## Follow one charging decision
 
@@ -57,7 +57,7 @@ Verification regenerates the deterministic trajectories, replays the historical 
 
 ## Where this could help
 
-Charging services may receive different driver priorities and operating policies. An explanation layer can help show why a feasible option was selected, while verified resource calculations continue to govern service. This paper studies that division of responsibilities in simulation.
+If a driver is sent past a nearby fixed station to a mobile charger, a useful recommendation should explain why the detour makes sense. The fixed station may have a long queue, and charging might start sooner at the mobile option even after the extra travel. On another trip, the driver might prefer a lower price, or the operator might want to keep the mobile charger available for another request. Making those trade-offs visible gives both sides a reason they can check. The study tests that division of responsibilities in simulation: the AI helps explain the choice, while verified resource calculations still determine what can be offered.
 
 ## Where to look
 
