@@ -2,15 +2,30 @@
 
 **Paper:** Agentic AI for Dynamic EV Charging: Explainable Coordination of Fixed Charging Stations and Mobile Charging Vehicles  
 **Author:** J. Dutta  
-**Published:** *IEEE Network*, vol. 40, no. 6, pp. 105-114, November 2026. [DOI: 10.1109/MNET.2026.3693605](https://doi.org/10.1109/MNET.2026.3693605)
+**Venue and status:** Published in *IEEE Network*, vol. 40, no. 6, pp. 105-114, November 2026. [DOI: 10.1109/MNET.2026.3693605](https://doi.org/10.1109/MNET.2026.3693605)
 
-## What the paper asks
+This repository brings together the supporting materials for this paper.
 
-A driver may ask for the fastest charge, while an operator wants to avoid an unnecessary mobile trip. Both priorities matter, but neither can free an occupied charging port or give a truck more energy. Can an AI coordinator account for those priorities and explain the decision without overriding what the chargers can actually do?
+## What problem are we solving?
+
+Two drivers arrive at a busy charging station: one needs the quickest charge, while the other is willing to wait for a lower price.
+The nearest fixed port is occupied, and a mobile charger may be able to help, but it has limited energy and needs time to reach a meeting point.
+The operator has to decide whether dispatching it is worth the trip or whether a fixed port will free up soon enough.
+An option that makes sense for one driver may not work for the other, and neither driver can tell why a particular option was offered without an explanation.
+
+## Why we did this
+
+We wanted to see whether AI could help the driver and operator make sense of those trade-offs. A recommendation should reflect their priorities and explain why it was made, but it should not override what the chargers can actually do. That is why we study explainable coordination separately from the simulator's checks on physical feasibility.
 
 ![Driver preference and operator intent inform a feasibility-first AI choice between fixed and mobile charging options.](figures/research_overview.png)
 
 *The driver and operator express their priorities. The simulator checks queues, travel, battery and availability before presenting feasible options. The AI chooses within the permitted set and provides an explanation. The physical charging system remains under the simulator's operational rules; the figure is a conceptual workflow, not a deployed autonomous controller.*
+
+## Where to start
+
+1. **Understand the comparison:** [follow one charging decision](#follow-one-charging-decision), then see [what was tested](#what-was-tested) and how satisfaction differs from queue wait.
+2. **Check the published results:** [what we found](#what-we-found) gives the six rows of Table 2 and explains how to read the trade-off.
+3. **Replay the evidence:** [reproduce the proof of concept](#reproduce-the-proof-of-concept) starts with the offline check. Use [where to look](#where-to-look) to go straight to the code, seeds, archived results, or technical guides.
 
 ## What we built
 
@@ -73,6 +88,8 @@ If a driver is sent past a nearby fixed station to a mobile charger, a useful re
 | Inspect the results, compliance checks and per-request explanations | [Results guide](results/README.md) |
 | Read the implementation | [Code guide](code/README.md) |
 | Find the experiment documentation and understand what is available | [Repository map](docs/folder-map.md) |
+
+The code and input guides explain how the simulator is built and how its synthetic requests are generated. In the results, `results/normal/` holds the original comparison and `results/extended/` holds the extended campaign. At the root, `reproduce.py` runs the checks and replays; `requirements.txt` is for offline work, `requirements-live.txt` is for optional live runs, and `release_manifest.json` records the packaged file hashes. The figure in `figures/` shows the decision workflow rather than a measured outcome.
 
 The two original guide PDFs stay at their original paths in SEEMS, and the executable companion is provided here. The [hybrid charging optimization companion](https://github.com/joy-dutta/hybrid-ev-charging-stackelberg) documents a separate dispatcher and fleet study; its infrastructure parameters and results are not the settings of the IEEE Network proof of concept.
 
