@@ -59,4 +59,4 @@ Satisfaction is a relative modeled utility, not survey feedback or an absolute m
 - **LLM calls** count the operator and EV events where a model is invoked, not tokens or power consumption. The archive includes recorded per-run call latency; offline replay does not recreate historical network timing.
 - **Feasibility** here means the simulator-generated option contract, port/availability and reserve rules. The compliance evidence measures the 490 audited selections, not a universal physical safety guarantee.
 
-See the [results](../results/README.md), [technical recreation guide](https://github.com/joy-dutta/SEEMS/blob/main/AGENTIC_EXPERIMENT_RECREATION_TECHNICAL_GUIDE.pdf) and [reproduction instructions](reproduction.md).
+See the [results](../results/README.md), [technical recreation guide](https://github.com/joy-dutta/SEEMS/blob/main/Agentic%20AI%20for%20Dynamic%20EV%20Charging/experiment-guides/AGENTIC_EXPERIMENT_RECREATION_TECHNICAL_GUIDE.pdf) and [reproduction instructions](reproduction.md).

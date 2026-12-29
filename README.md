@@ -82,8 +82,8 @@ If a driver is sent past a nearby fixed station to a mobile charger, a useful re
 |---|---|
 | What the paper contributes | [Published article](https://doi.org/10.1109/MNET.2026.3693605) |
 | The setup, controller modes, and how to read the results | [How the charging experiment works](Experiment%20Documentation.md) |
-| What happens to a charging request in an example | [Plain-language experiment guide](https://github.com/joy-dutta/SEEMS/blob/main/AGENTIC_EXPERIMENT_GUIDE_EASY_READ.pdf) |
-| The equations, parameters, feasibility checks, and output columns | [Technical recreation guide](https://github.com/joy-dutta/SEEMS/blob/main/AGENTIC_EXPERIMENT_RECREATION_TECHNICAL_GUIDE.pdf) |
+| What happens to a charging request in an example | [Plain-language experiment guide](https://github.com/joy-dutta/SEEMS/blob/main/Agentic%20AI%20for%20Dynamic%20EV%20Charging/experiment-guides/AGENTIC_EXPERIMENT_GUIDE_EASY_READ.pdf) |
+| The equations, parameters, feasibility checks, and output columns | [Technical recreation guide](https://github.com/joy-dutta/SEEMS/blob/main/Agentic%20AI%20for%20Dynamic%20EV%20Charging/experiment-guides/AGENTIC_EXPERIMENT_RECREATION_TECHNICAL_GUIDE.pdf) |
 | Understand the mathematical model and paper-specific assumptions | [Model and metrics](docs/model-and-metrics.md) |
 | Run the simulator and reproduce Table 2 offline | [Reproduction guide](docs/reproduction.md) |
 | Explore the recorded seeds, synthetic requests, and archived decisions | [Data guide](data/README.md) |

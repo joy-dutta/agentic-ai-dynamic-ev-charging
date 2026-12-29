@@ -88,11 +88,11 @@ Use these two PDFs when you want to go from a driver's decision to the calculati
 
 1. **Plain-language experiment guide**
 
-   Explains the real-world analogy, EV/FCS/MCV setup, controller modes, EV and operator intents, result columns, and interpretation of the normal and extended evaluations. File name: "AGENTIC_EXPERIMENT_GUIDE_EASY_READ"
+   Explains the real-world analogy, EV/FCS/MCV setup, controller modes, EV and operator intents, result columns, and interpretation of the normal and extended evaluations. Open [`AGENTIC_EXPERIMENT_GUIDE_EASY_READ.pdf`](https://github.com/joy-dutta/SEEMS/blob/main/Agentic%20AI%20for%20Dynamic%20EV%20Charging/experiment-guides/AGENTIC_EXPERIMENT_GUIDE_EASY_READ.pdf).
 
 2. **Technical recreation guide**
 
-   Provides the mathematical formulas, queueing logic, satisfaction calculation, MCV deployment rules, bounded LLM contract, controller definitions, output files, and parameter values needed to recreate the experiment. File name: "AGENTIC_EXPERIMENT_RECREATION_TECHNICAL_GUIDE"
+   Provides the mathematical formulas, queueing logic, satisfaction calculation, MCV deployment rules, bounded LLM contract, controller definitions, output files, and parameter values needed to recreate the experiment. Open [`AGENTIC_EXPERIMENT_RECREATION_TECHNICAL_GUIDE.pdf`](https://github.com/joy-dutta/SEEMS/blob/main/Agentic%20AI%20for%20Dynamic%20EV%20Charging/experiment-guides/AGENTIC_EXPERIMENT_RECREATION_TECHNICAL_GUIDE.pdf).
 
 Together, these documents expand the compact proof-of-concept section in the IEEE Network article. The article itself is space-limited, while the repository documents provide the full practical and technical detail for reviewers and future researchers.
 
