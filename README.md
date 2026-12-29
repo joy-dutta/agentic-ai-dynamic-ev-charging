@@ -104,3 +104,23 @@ Original software and supporting materials in this repository are available unde
 ## Folder guides
 
 Use the [document guide](docs/README.md) for the model, repository map and replay instructions; the [figure guide](figures/README.md) explains the workflow illustration.
+
+## How to Cite
+
+**Cite the paper** when referring to the research contribution, methods, framework, or findings.
+
+> J. Dutta, "Agentic AI for Dynamic EV Charging: Explainable Coordination of Fixed Charging Stations and Mobile Charging Vehicles," *IEEE Network*, vol. 40, no. 6, pp. 105-114, Nov. 2026, [doi: 10.1109/MNET.2026.3693605](https://doi.org/10.1109/MNET.2026.3693605). **Status:** Published.
+
+**Cite the companion repository** when using the supporting materials for this study. The reference below identifies the paper's companion rather than the SEEMS project as a whole.
+
+> J. Dutta, "Agentic AI for Dynamic EV Charging: Explainable Coordination of Fixed Charging Stations and Mobile Charging Vehicles: paper companion," GitHub repository, 2026. Available: [https://github.com/joy-dutta/agentic-ai-dynamic-ev-charging](https://github.com/joy-dutta/agentic-ai-dynamic-ev-charging).
+
+```bibtex
+@misc{agentic_ai_dynamic_ev_charging_repo,
+  author       = {Dutta, Joy},
+  title        = {{Agentic AI for Dynamic EV Charging: Explainable Coordination of Fixed Charging Stations and Mobile Charging Vehicles: paper companion}},
+  howpublished = {\url{https://github.com/joy-dutta/agentic-ai-dynamic-ev-charging}},
+  year         = {2026},
+  note         = {Accessed: <month> <year>}
+}
+```
