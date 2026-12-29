@@ -70,7 +70,7 @@ python -m pip install -r requirements.txt
 python -B reproduce.py verify
 ```
 
-Verification regenerates the deterministic trajectories, replays the historical LLM selections and applied dispatch actions, checks all 72 extended runs and 1,350 per-EV choices, and verifies the original ten-EV comparison. It does not ask a live model to generate the same decisions. A fresh paid run is optional and uses your own environment credentials. See the [reproduction guide](docs/reproduction.md).
+Verification regenerates the deterministic trajectories, replays the historical LLM selections and applied dispatch actions, checks all 72 extended runs and 1,350 per-EV choices, and verifies the single-seed ten-EV comparison. It does not ask a live model to generate the same decisions. A fresh paid run is optional and uses your own environment credentials. See the [reproduction guide](docs/reproduction.md).
 
 ## Where this could help
 
@@ -81,7 +81,7 @@ If a driver is sent past a nearby fixed station to a mobile charger, a useful re
 | I want to understand... | Start here |
 |---|---|
 | What the paper contributes | [Published article](https://doi.org/10.1109/MNET.2026.3693605) |
-| The setup, controller modes, and how to read the results | [Experiment documentation from the earlier repository README](Experiment%20Documentation.md) |
+| The setup, controller modes, and how to read the results | [How the charging experiment works](Experiment%20Documentation.md) |
 | What happens to a charging request in an example | [Plain-language experiment guide](https://github.com/joy-dutta/SEEMS/blob/main/AGENTIC_EXPERIMENT_GUIDE_EASY_READ.pdf) |
 | The equations, parameters, feasibility checks, and output columns | [Technical recreation guide](https://github.com/joy-dutta/SEEMS/blob/main/AGENTIC_EXPERIMENT_RECREATION_TECHNICAL_GUIDE.pdf) |
 | Understand the mathematical model and paper-specific assumptions | [Model and metrics](docs/model-and-metrics.md) |
@@ -93,7 +93,7 @@ If a driver is sent past a nearby fixed station to a mobile charger, a useful re
 
 The code and input guides explain how the simulator is built and how its synthetic requests are generated. In the results, `results/normal/` holds the original comparison and `results/extended/` holds the extended campaign. At the root, `reproduce.py` runs the checks and replays; `requirements.txt` is for offline work, `requirements-live.txt` is for optional live runs, and `release_manifest.json` records the packaged file hashes. The figure in `figures/` shows the decision workflow rather than a measured outcome.
 
-The two original guide PDFs stay at their original paths in SEEMS, and the executable companion is provided here. The [hybrid charging optimization companion](https://github.com/joy-dutta/hybrid-ev-charging-stackelberg) documents a separate dispatcher and fleet study; its infrastructure parameters and results are not the settings of the IEEE Network proof of concept.
+The two guide PDFs explain the practical setup and the calculations. Use this repository's simulator and results to reproduce the IEEE Network comparison. The [hybrid charging optimization companion](https://github.com/joy-dutta/hybrid-ev-charging-stackelberg) studies fleet size and dispatch under different infrastructure assumptions.
 
 [Back to SEEMS](https://github.com/joy-dutta/SEEMS)
 

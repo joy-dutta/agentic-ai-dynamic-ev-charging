@@ -1,6 +1,12 @@
-# seed 20260428
+# Follow one charging run: 20260428
 
-Scenario: `representative_hybrid_threshold`; Controller: `llm_operator_only`; Seed: `seed_20260428`. Compare runs with the same scenario and seed before attributing a difference to the controller.
+This is the run for scenario `representative_hybrid_threshold`, controller `llm_operator_only` and seed `seed_20260428`.
+
+Start with the simulation summary if you want the whole run's outcome.
+
+Use the master log to see when resources or queues changed, then open an EV log to see which option one driver was offered or selected.
+
+To compare controllers, find the same scenario and seed under the other controller. That keeps the simulated requests the same.
 
 [Shared run-log guide](../../../README.md)
 

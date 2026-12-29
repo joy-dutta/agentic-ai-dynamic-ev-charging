@@ -1,6 +1,12 @@
-# deterministic fixed
+# Runs for the deterministic fixed controller
 
-Scenario: `representative_strong_stress`; Controller: `deterministic_fixed`. Compare runs with the same scenario and seed before attributing a difference to the controller.
+These runs show how `deterministic_fixed` handles demand in `representative_strong_stress`.
+
+Each seed identifies one stream of arriving drivers. Pick the seed you want to trace from the results table.
+
+Open that seed's summary for the run outcomes or its event and driver logs to see the decisions behind them.
+
+Compare another controller on the same seed and scenario if you want to see what the controller changed.
 
 [Shared run-log guide](../../README.md)
 

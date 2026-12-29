@@ -1,10 +1,16 @@
 # Inputs, seeds and provenance
 
-The inputs are generated synthetically from the scenario and random seed. Locations, EV identifiers, battery states and vehicle types are part of the simulated case, not personal customer records.
+To compare controllers fairly, give them the same simulated arrivals. The scenario tells you how many vehicles arrive and how often; the seed identifies one repeatable stream.
+
+The inputs also describe a simulated vehicle's location, energy needs and preference. They are not customer records.
+
+Use the manifest and input generator to see which requests were shared, then follow the decision and compliance records to see what each controller did with them.
+
+These links keep the single-seed example separate from the three-seed comparisons used in the paper.
 
 | Input | Location |
 |---|---|
-| Original run manifest | [run_manifest.json](../results/extended/run_manifest.json) |
+| Run settings and identifiers | [run_manifest.json](../results/extended/run_manifest.json) |
 | Sweep | 10-30 EVs in steps of two; seed `20260427`; 60 seconds between arrivals. |
 | Representative runs | Seeds `20260427`, `20260428`, `20260429`, 10-EV routine/threshold and 30-EV stress conditions. |
 | Request generation | `ExtendedEVIntentFactory` in [extended_evaluation.py](../code/extended_evaluation.py) and `EVIntentFactory` in [multi_fleet_simulation.py](../code/multi_fleet_simulation.py). |
@@ -12,8 +18,8 @@ The inputs are generated synthetically from the scenario and random seed. Locati
 | Archived decisions and feasibility | [per-EV choices](../results/extended/per_ev_choices.csv), [compliance audit](../results/extended/compliance_audit.csv) and [per-run decisions](../results/extended/per_run_logs/). |
 | Source provenance | [source_provenance.json](source_provenance.json) records source and staged hashes; [release_manifest.json](../release_manifest.json) pins the final distributable files. |
 
-The source provenance hashes identify the locally recovered materials before any reconstruction edits. Current working source files had later changes to the policy knobs and satisfaction calculation. The published experiment configuration was recovered from the existing technical recreation guide and verified by exact matching of all logged choices and outcomes after restoration. The original results are retained; only machine-specific log paths were made relative and unrelated or stale outputs were excluded. The public configuration contains only the model name. No private API configuration file or environment is included.
+The source provenance record identifies the inputs and code used to build this reproducibility package. We used the technical recreation guide to match the published policy settings and satisfaction calculation, then checked the logged choices and outcomes. We made machine-specific log paths relative and kept the outputs relevant to this study. The public configuration specifies a model name but does not include private API configuration.
 
-The original source for live prompt wording is the recovered LLM interface. Raw provider responses, complete raw prompts and provider-side model snapshot identifiers are not archived. As such, offline replay establishes the reported trajectories, not bitwise repetition of model sampling or historical server latency. Fresh live runs are independent, explicitly authorized tests.
+The LLM interface defines the prompts for optional live runs. Raw provider responses, complete raw prompts and provider-side model snapshot identifiers are not archived. As such, offline replay establishes the reported trajectories, not bitwise repetition of model sampling or historical server latency. Fresh live runs are independent, explicitly authorized tests.
 
 [Reproduction guide](../docs/reproduction.md) | [Results guide](../results/README.md)

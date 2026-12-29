@@ -1,6 +1,12 @@
-# representative strong stress
+# Controller runs for this charging scenario
 
-Scenario: `representative_strong_stress`. Compare runs with the same scenario and seed before attributing a difference to the controller.
+This folder groups the runs for `representative_strong_stress`. Use the scenario identifier to find the matching rows in the results tables.
+
+Each controller responds according to its own rule for dispatching mobile equipment or choosing an offer.
+
+Choose a controller, then a seed to reach the run summary and driver logs.
+
+When comparing controllers, use the same seed so changes in who arrived do not get mistaken for changes in the decision rule.
 
 [Back to the parent guide](../README.md)
 

@@ -1,6 +1,12 @@
 # Extended results behind the IEEE Network paper
 
-Suppose the paper shows that one controller gave a higher preference score but made drivers wait longer. Start with `main_table.csv` to see the trade-off, then open `aggregate_summary.csv` for the three-seed averages. If you want to see who waited or why one driver took a mobile offer, use the individual EV choices and run logs below.
+As more drivers compete for the same ports, the controller has to decide who uses a fixed station and when mobile support is worth sending.
+
+Start with the paper-style table and the three-seed averages to compare queue wait, total time and modeled satisfaction.
+
+If a row surprises you, open the individual run, find a particular driver's decision, and check which options the simulator allowed.
+
+The demand sweep, representative runs and compliance audit answer different parts of that question. The links below show which file to open for each.
 
 [Back to the parent guide](../README.md)
 

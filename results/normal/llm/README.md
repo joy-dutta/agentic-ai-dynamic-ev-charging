@@ -1,6 +1,12 @@
-# llm
+# One ten-EV run: AI-assisted controller
 
-These are the individual records and summary for the original AI-assisted comparison run. This folder is from one simulated demand stream.
+This folder follows the same ten drivers through the AI-assisted controller's charging choices.
+
+Start with the run summary to see waiting, time and the preference score for the group.
+
+Open an individual driver log to see what the simulator offered, which option was taken and when the driver could charge.
+
+Compare that driver with the other controller on the same demand stream before attributing a difference to the decision rule.
 
 [Back to the parent guide](../README.md)
 

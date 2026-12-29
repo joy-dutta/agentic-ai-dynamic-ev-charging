@@ -1,6 +1,12 @@
-# seed 20260427
+# Follow one charging run: 20260427
 
-Scenario: `stage1_ev10_ia60`; Controller: `deterministic_satisfaction`; Seed: `seed_20260427`. Compare runs with the same scenario and seed before attributing a difference to the controller.
+This is the run for scenario `stage1_ev10_ia60`, controller `deterministic_satisfaction` and seed `seed_20260427`.
+
+Start with the simulation summary if you want the whole run's outcome.
+
+Use the master log to see when resources or queues changed, then open an EV log to see which option one driver was offered or selected.
+
+To compare controllers, find the same scenario and seed under the other controller. That keeps the simulated requests the same.
 
 [Shared run-log guide](../../../README.md)
 

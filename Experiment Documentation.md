@@ -1,10 +1,10 @@
 # Agentic AI experiment documentation
 
-The text below preserves the original GitHub explanation of the proof of concept and its extended evaluation, including its then-current publication status. See [the paper companion](README.md) for the published citation and links to both experiment guides. The [project archive](https://github.com/joy-dutta/SEEMS/blob/30e738b7a9ef0c0192de97e8901d786c33ea8c6a/README.md) also preserves the original full README.
+We use one simulated network to test a practical question: can AI help an operator and a driver choose a charging option without overriding the rules that keep that option feasible? This guide describes the physical setup, the controllers and the tests. See [the paper companion](README.md) for the published citation and both experiment guides.
 
 ## Role in Agentic AI for Hybrid EV Charging
 
-This repository also supports a second line of work on **agentic AI for dynamic EV charging**, currently under review as an IEEE Network Magazine article:
+The IEEE Network study compares ways to coordinate fixed and mobile chargers when travel, waiting and price all matter:
 
 > *Agentic AI for Dynamic EV Charging: Explainable Coordination of Fixed Charging Stations and Mobile Charging Vehicles*
 
@@ -68,9 +68,9 @@ The weights depend on the EV intent. A `time_optimized` EV gives more importance
 This satisfaction score is used consistently across deterministic and LLM-assisted runs.
 
 
-### Extended Evaluation for the Paper Revision
+### Testing the controllers as demand increases
 
-To make the proof-of-concept stronger for peer review, an extended evaluation was added. It includes:
+We tested more demand levels to see when mobile support starts to matter. We also repeated the representative cases on three seeds and tested the operator and driver AI roles separately so one comparison would not hide what each role does. The evaluation includes:
 
 - a demand sweep over EV counts from 10 to 30;
 - the three controller modes listed above;
@@ -82,9 +82,9 @@ To make the proof-of-concept stronger for peer review, an extended evaluation wa
 
 The extended evaluation found that hybrid FCS-MCV activity appeared already at the 10-EV case. Therefore, the routine and hybrid-threshold cases coincide in this particular experiment. A stronger stress scenario with 30 EVs was also evaluated. These results should be interpreted carefully. The satisfaction-maximizing deterministic controller is very strong and often reduces waiting time by aggressively selecting MCV options. The LLM-assisted controller does not simply minimize waiting time. Instead, it provides a bounded, policy-aware coordination layer that balances EV satisfaction, operator intent, and scarce mobile-charger use.
 
-### Repository Documents for Reviewers
+### Guides to the setup and calculations
 
-To support the IEEE Network review process, this repository includes two companion PDFs for the agentic AI proof-of-concept:
+Use these two PDFs when you want to go from a driver's decision to the calculations behind it:
 
 1. **Plain-language experiment guide**
 
@@ -121,7 +121,7 @@ For the IEEE Network agentic-AI proof-of-concept, the repository provides two ad
 - a plain-language guide to the normal and extended evaluations;
 - a technical recreation guide with all formulas, parameters, controller modes, and output-file descriptions.
 
-These documents are intended to help reviewers trace the paper's proof-of-concept claims back to the simulator assumptions, calculations, and result files. If the source code is not yet public during peer review, the technical recreation guide provides the necessary details to independently reproduce the experiment structure and metrics.
+Pair these guides with the [simulator and reproduction instructions](docs/reproduction.md) to trace the paper's claims to the assumptions, calculations and result files.
 
 
 

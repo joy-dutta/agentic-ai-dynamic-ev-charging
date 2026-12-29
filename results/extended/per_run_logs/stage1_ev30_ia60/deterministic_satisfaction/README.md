@@ -1,6 +1,12 @@
-# deterministic satisfaction
+# Runs for the deterministic satisfaction controller
 
-Scenario: `stage1_ev30_ia60`; Controller: `deterministic_satisfaction`. Compare runs with the same scenario and seed before attributing a difference to the controller.
+These runs show how `deterministic_satisfaction` handles demand in `stage1_ev30_ia60`.
+
+Each seed identifies one stream of arriving drivers. Pick the seed you want to trace from the results table.
+
+Open that seed's summary for the run outcomes or its event and driver logs to see the decisions behind them.
+
+Compare another controller on the same seed and scenario if you want to see what the controller changed.
 
 [Shared run-log guide](../../README.md)
 

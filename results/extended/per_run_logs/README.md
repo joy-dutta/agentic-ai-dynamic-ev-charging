@@ -1,10 +1,12 @@
 # Follow a charging run from scenario to seed
 
-To follow one driver's choice, first pick the demand scenario, then the controller and seed. A seed is an identifier for one simulated stream of arrivals. Use the same scenario and seed when comparing controllers so you are not comparing two different sets of drivers.
+To understand why one driver took a particular offer, start by finding the demand scenario in the results table.
 
-A seed folder has a run summary, a chronological event log, and one file per simulated EV. Start with the summary; use the event log and EV files to check individual choices.
+Within the scenario, choose the controller. The seed identifies the simulated arrivals, so use the same seed if you compare decisions.
 
-Scenario names beginning with `stage1_` are demand-sweep runs. Names beginning with `representative_` are the cases selected for detailed comparisons.
+A seed folder has a run summary, a master event log and one file per EV. The run summary gives the totals; the other files explain how those totals came about.
+
+Folder names beginning with `stage1_` are demand-sweep runs. Names beginning with `representative_` are the cases chosen for a more detailed comparison.
 
 [Back to the parent guide](../README.md)
 

@@ -1,6 +1,12 @@
-# stage1 ev22 ia60
+# Controller runs for this charging scenario
 
-Scenario: `stage1_ev22_ia60`. Compare runs with the same scenario and seed before attributing a difference to the controller.
+This folder groups the runs for `stage1_ev22_ia60`. Use the scenario identifier to find the matching rows in the results tables.
+
+Each controller responds according to its own rule for dispatching mobile equipment or choosing an offer.
+
+Choose a controller, then a seed to reach the run summary and driver logs.
+
+When comparing controllers, use the same seed so changes in who arrived do not get mistaken for changes in the decision rule.
 
 [Back to the parent guide](../README.md)
 
