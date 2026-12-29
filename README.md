@@ -59,6 +59,8 @@ The following reproduces the six rows of Table 2 from the published article. Eve
 
 The full LLM controller offers a different balance of satisfaction, waiting, journey time and mobile resource use. The deterministic satisfaction rule achieved the shortest average queue waits in both conditions. All 490 archived EV-side LLM decisions across the extended campaign selected feasible options, with no recorded invalid-output or fallback events. The [results guide](results/README.md) explains the metric definitions, role ablations, dispatch decisions and call timing.
 
+For the plain-language takeaway and the files behind these results, see the [results guide](results/README.md#takeaway).
+
 ## Reproduce the proof of concept
 
 Use the included code and archived decisions to rerun the published simulator without an internet connection or an API key:
@@ -98,3 +100,7 @@ The two original guide PDFs stay at their original paths in SEEMS, and the execu
 ## License
 
 Original software and supporting materials in this repository are available under the [MIT License](LICENSE). Linked articles and third-party materials retain their own terms.
+
+## Folder guides
+
+Use the [document guide](docs/README.md) for the model, repository map and replay instructions; the [figure guide](figures/README.md) explains the workflow illustration.
